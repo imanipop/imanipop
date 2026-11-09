@@ -10,13 +10,9 @@
 </div>
 
 <p align="center">
-  <a href="https://your-portfolio-link.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=BCFF4A" />
-  </a>
-  <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1E5EFF?style=for-the-badge&logo=linkedin&logoColor=ffffff" />
-  </a>
-  <a href="mailto:your-email@example.com">
+ 
+  
+  <a href="mailto:victor7imani@example.com">
     <img src="https://img.shields.io/badge/Email-BCFF4A?style=for-the-badge&logo=gmail&logoColor=0B1020" />
   </a>
 </p>
