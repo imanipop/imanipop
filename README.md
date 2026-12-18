@@ -32,7 +32,7 @@
 ## About Me
 
 I design and build polished digital experiences with a strong focus on usability, product thinking, and modern interfaces.
-
+Currently working towards building skills i building agentic systems and making ai models better in terms of integration into real world businesses
 My work blends:
 - frontend development
 - mobile app experiences
